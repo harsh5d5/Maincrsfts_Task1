@@ -1,0 +1,42 @@
+============================================================
+           PROJECT REPORT: TASK 1 - HOUSE PRICE PREDICTOR
+============================================================
+
+1. PROJECT OBJECTIVE
+The goal of this project is to implement a Machine Learning workflow 
+using the California Housing dataset to predict median house values 
+using a Linear Regression model.
+
+2. DATASET OVERVIEW
+- Source: Scikit-learn (fetch_california_housing)
+- Samples: 20,640
+- Features: 8 Numerical features (Median Income, House Age, Avg Rooms, 
+  Avg Bedrooms, Population, Avg Occupancy, Latitude, Longitude).
+- Target: Median House Value (in units of $100,000).
+
+3. PREPROCESSING STEPS
+- Data Loading: Data was loaded directly from scikit-learn datasets.
+- Imputation: Handled potential missing values using Median Imputation.
+- Scaling: Standardized features using StandardScaler to ensure the 
+  Linear Regression model performs optimally.
+- Feature Engineering: Implemented Polynomial Features (degree 2) 
+  to capture non-linear relationships between features.
+
+4. MODEL SELECTION
+- Model: Linear Regression (LinearRegression)
+- Rationale: As per the task requirement, a Linear Regression model 
+  was chosen. Polynomial transformation was added to boost the 
+  accuracy while remaining within the Linear Regression framework.
+
+5. RESULTS & METRICS
+- R-squared (Accuracy): 0.6457 (64.57%)
+- MAE (Mean Absolute Error): 0.4704
+- RMSE (Root Mean Squared Error): 0.6725
+
+6. CONCLUSION & FUTURE IMPROVEMENTS
+The project successfully demonstrates the full ML lifecycle. While the 
+Linear Regression model provides a solid baseline accuracy of 64.57%, 
+future work could include using ensemble methods like Random Forest 
+(which tested at 80% accuracy) or Gradient Boosting for even better 
+predictions.
+============================================================
